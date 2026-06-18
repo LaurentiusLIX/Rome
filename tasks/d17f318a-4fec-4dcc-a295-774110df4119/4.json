@@ -1,0 +1,9 @@
+{
+  "id": "4",
+  "subject": "Task 4: Apfel platzieren und zeichnen",
+  "description": "spawnApple und drawApple Funktionen",
+  "activeForm": "Apfel implementieren",
+  "status": "completed",
+  "blocks": [],
+  "blockedBy": []
+}

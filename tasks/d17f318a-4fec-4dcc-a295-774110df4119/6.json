@@ -1,0 +1,9 @@
+{
+  "id": "6",
+  "subject": "Task 6: Spielschleife und Bewegung",
+  "description": "move Funktion, setInterval Game Loop, Score-Anzeige, Kollisionserkennung",
+  "activeForm": "Spielschleife implementieren",
+  "status": "completed",
+  "blocks": [],
+  "blockedBy": []
+}

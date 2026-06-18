@@ -1,0 +1,9 @@
+{
+  "id": "2",
+  "subject": "Task 2: Canvas initialisieren",
+  "description": "Canvas setup in snake.js, drawGrid Funktion, im Browser prüfen",
+  "activeForm": "Canvas initialisieren",
+  "status": "completed",
+  "blocks": [],
+  "blockedBy": []
+}

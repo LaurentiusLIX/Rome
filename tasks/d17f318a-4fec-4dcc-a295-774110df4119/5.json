@@ -1,0 +1,9 @@
+{
+  "id": "5",
+  "subject": "Task 5: Steuerung mit Pfeiltasten",
+  "description": "keydown Event Listener, 180° Umkehr verhindern, preventDefault",
+  "activeForm": "Steuerung implementieren",
+  "status": "completed",
+  "blocks": [],
+  "blockedBy": []
+}

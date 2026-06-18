@@ -1,0 +1,9 @@
+{
+  "id": "7",
+  "subject": "Task 7: Game Over und Restart",
+  "description": "gameOver Funktion, Highscore in localStorage, Restart-Button",
+  "activeForm": "Game Over implementieren",
+  "status": "completed",
+  "blocks": [],
+  "blockedBy": []
+}

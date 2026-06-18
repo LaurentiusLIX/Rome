@@ -1,0 +1,9 @@
+{
+  "id": "3",
+  "subject": "Task 3: Snake initialisieren und zeichnen",
+  "description": "initSnake und drawSnake Funktionen, Snake auf Canvas sichtbar machen",
+  "activeForm": "Snake initialisieren",
+  "status": "completed",
+  "blocks": [],
+  "blockedBy": []
+}
